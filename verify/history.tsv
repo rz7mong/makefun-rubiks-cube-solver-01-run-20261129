@@ -1,0 +1,49 @@
+ts	id	event	commit	hash	note	result
+2026-11-29T05:16:26Z	deterministic	add	no-commit	1ddf04037d7ecf4a	Two runs of main.ts on the practice set write byte-identical solution.txt files	unchecked
+2026-11-29T05:16:26Z	wall-time	add	no-commit	1ddf04037d7ecf4a	The whole 10-instance set finishes in under 60 s locally and under 60 s when scaled by the 2.1x grader factor	unchecked
+2026-11-29T05:16:26Z	every-solution-valid	add	no-commit	239ffb514701a2ec	Every emitted solution, applied to its scramble, returns the solved cube (Cube.isSolved and the kit checker agree)	unchecked
+2026-11-29T05:16:26Z	no-empty-solution	add	no-commit	239ffb514701a2ec	No solution.txt in the practice set is empty	unchecked
+2026-11-29T05:16:26Z	solution-length	add	no-commit	239ffb514701a2ec	Every solution is at most 22 moves long	unchecked
+2026-11-29T05:16:27Z	score-above-baseline	add	no-commit	1ddf04037d7ecf4a	The grade-local score (666,633) strictly exceeds the house baseline (564,967)	unchecked
+2026-11-29T05:16:27Z	retry-never-triggers	add	no-commit	239ffb514701a2ec	Every first-solution node cost (both sides, all 10 practice cubes) stays under the 4M cap, so the 20M retry never triggers	unchecked
+2026-11-29T05:16:27Z	main-stdlib-only	add	no-commit	1ddf04037d7ecf4a	The solver imports only node:fs/node:path and local .mjs files; no fetch, no Date.now, no Math.random	unchecked
+2026-11-29T05:16:27Z	repo-size	add	no-commit	239ffb514701a2ec	The repo is at most 1 MiB	unchecked
+2026-11-29T05:21:32Z	deterministic	run	no-commit	1ddf04037d7ecf4a	exit 0, 20.5 s	holds
+2026-11-29T05:21:53Z	wall-time	run	no-commit	1ddf04037d7ecf4a	exit 0, 21.2 s	holds
+2026-11-29T05:22:14Z	every-solution-valid	run	no-commit	239ffb514701a2ec	exit 0, 20.7 s	holds
+2026-11-29T05:22:35Z	no-empty-solution	run	no-commit	239ffb514701a2ec	exit 0, 20.2 s	holds
+2026-11-29T05:22:55Z	solution-length	run	no-commit	239ffb514701a2ec	exit 0, 22.1 s	holds
+2026-11-29T05:23:17Z	score-above-baseline	run	no-commit	1ddf04037d7ecf4a	exit 0, 20.8 s	holds
+2026-11-29T05:23:38Z	retry-never-triggers	run	no-commit	239ffb514701a2ec	exit 0, 20.2 s	holds
+2026-11-29T05:23:58Z	main-stdlib-only	run	no-commit	1ddf04037d7ecf4a	exit 0, 22 s	holds
+2026-11-29T05:24:20Z	repo-size	run	no-commit	239ffb514701a2ec	exit 0, 24.7 s	holds
+2026-11-29T05:29:54Z	score-above-baseline	amend	no-commit	1ddf04037d7ecf4a	was {"property":"The grade-local score (666,633) strictly exceeds the house baseline (564,967)","covers":"search.mjs","command":"node verify/check_properties.mjs","level":"exhaustive"} evidence: Review round 1 fix F3 raised IMPROVE_NODES from 8M to 10M; grade-local re-run confirms score 671,393 (was 666,633), baseline 564,967, gate cleared.	unchecked
+2026-11-29T05:29:55Z	deterministic	run	no-commit	1ddf04037d7ecf4a	exit 0, 32.2 s	holds
+2026-11-29T05:30:27Z	wall-time	run	no-commit	1ddf04037d7ecf4a	exit 0, 30 s	holds
+2026-11-29T05:30:57Z	every-solution-valid	run	no-commit	4b572fe713927ed6	exit 0, 26.5 s	holds
+2026-11-29T05:31:24Z	no-empty-solution	run	no-commit	4b572fe713927ed6	exit 0, 25.9 s	holds
+2026-11-29T05:31:50Z	solution-length	run	no-commit	4b572fe713927ed6	exit 0, 25.4 s	holds
+2026-11-29T05:32:15Z	score-above-baseline	run	no-commit	1ddf04037d7ecf4a	exit 0, 25 s	holds
+2026-11-29T05:32:40Z	retry-never-triggers	run	no-commit	4b572fe713927ed6	exit 0, 27.9 s	holds
+2026-11-29T05:33:08Z	main-stdlib-only	run	no-commit	1ddf04037d7ecf4a	exit 0, 35.5 s	holds
+2026-11-29T05:33:44Z	repo-size	run	no-commit	4b572fe713927ed6	exit 0, 25.4 s	holds
+2026-11-29T05:34:19Z	every-solution-valid	sync	no-commit	4b572fe713927ed6	Review round 1 fixes F2 (per-instance try/catch) and F3 (IMPROVE_NODES 8M to 10M, score 671,393). Checker re-run: all 9 properties hold; grade-local confirms 671,393.	holds
+2026-11-29T05:34:19Z	no-empty-solution	sync	no-commit	4b572fe713927ed6	Review round 1 fixes F2 (per-instance try/catch) and F3 (IMPROVE_NODES 8M to 10M, score 671,393). Checker re-run: all 9 properties hold; grade-local confirms 671,393.	holds
+2026-11-29T05:34:19Z	solution-length	sync	no-commit	4b572fe713927ed6	Review round 1 fixes F2 (per-instance try/catch) and F3 (IMPROVE_NODES 8M to 10M, score 671,393). Checker re-run: all 9 properties hold; grade-local confirms 671,393.	holds
+2026-11-29T05:34:19Z	retry-never-triggers	sync	no-commit	4b572fe713927ed6	Review round 1 fixes F2 (per-instance try/catch) and F3 (IMPROVE_NODES 8M to 10M, score 671,393). Checker re-run: all 9 properties hold; grade-local confirms 671,393.	holds
+2026-11-29T05:34:19Z	repo-size	sync	no-commit	4b572fe713927ed6	Review round 1 fixes F2 (per-instance try/catch) and F3 (IMPROVE_NODES 8M to 10M, score 671,393). Checker re-run: all 9 properties hold; grade-local confirms 671,393.	holds
+2026-11-29T06:02:14Z	deterministic	run	no-commit	1ddf04037d7ecf4a	exit 0, 45 s	holds
+2026-11-29T06:02:59Z	wall-time	run	no-commit	1ddf04037d7ecf4a	exit 1, 65.8 s	broken
+2026-11-29T06:04:05Z	every-solution-valid	run	no-commit	5426367925413d2d	exit 0, 42 s	holds
+2026-11-29T06:04:47Z	no-empty-solution	run	no-commit	5426367925413d2d	exit 0, 35.2 s	holds
+2026-11-29T06:05:22Z	solution-length	run	no-commit	5426367925413d2d	exit 0, 33.7 s	holds
+2026-11-29T06:05:56Z	score-above-baseline	run	no-commit	1ddf04037d7ecf4a	exit 0, 33.5 s	holds
+2026-11-29T06:06:30Z	retry-never-triggers	run	no-commit	5426367925413d2d	exit 0, 32.9 s	holds
+2026-11-29T06:07:03Z	main-stdlib-only	run	no-commit	1ddf04037d7ecf4a	exit 0, 33.8 s	holds
+2026-11-29T06:07:36Z	repo-size	run	no-commit	5426367925413d2d	exit 0, 34.8 s	holds
+2026-11-29T06:08:19Z	wall-time	run	no-commit	1ddf04037d7ecf4a	exit 0, 32.2 s	holds
+2026-11-29T06:08:56Z	every-solution-valid	sync	no-commit	5426367925413d2d	IMPROVE_NODES raised 10M to 15M (score 671,393 to 686,184; 15M/20M/25M give identical solutions, so 15M is the plateau and the best safe config). Re-ran check_properties.mjs: all 9 properties hold; grade-local confirms 686,184.	holds
+2026-11-29T06:08:56Z	no-empty-solution	sync	no-commit	5426367925413d2d	IMPROVE_NODES raised 10M to 15M (score 671,393 to 686,184; 15M/20M/25M give identical solutions, so 15M is the plateau and the best safe config). Re-ran check_properties.mjs: all 9 properties hold; grade-local confirms 686,184.	holds
+2026-11-29T06:08:56Z	solution-length	sync	no-commit	5426367925413d2d	IMPROVE_NODES raised 10M to 15M (score 671,393 to 686,184; 15M/20M/25M give identical solutions, so 15M is the plateau and the best safe config). Re-ran check_properties.mjs: all 9 properties hold; grade-local confirms 686,184.	holds
+2026-11-29T06:08:56Z	retry-never-triggers	sync	no-commit	5426367925413d2d	IMPROVE_NODES raised 10M to 15M (score 671,393 to 686,184; 15M/20M/25M give identical solutions, so 15M is the plateau and the best safe config). Re-ran check_properties.mjs: all 9 properties hold; grade-local confirms 686,184.	holds
+2026-11-29T06:08:56Z	repo-size	sync	no-commit	5426367925413d2d	IMPROVE_NODES raised 10M to 15M (score 671,393 to 686,184; 15M/20M/25M give identical solutions, so 15M is the plateau and the best safe config). Re-ran check_properties.mjs: all 9 properties hold; grade-local confirms 686,184.	holds

@@ -1,0 +1,13 @@
+PASS deterministic: two runs byte-identical over all 10 solutions (run1 9370 ms, run2 9051 ms)
+PASS wall-time: local 9.4 s, grader-scaled (x2.1) 19.7 s, both under 60 s
+  too long: i001 len 23
+  not solved after applying: i001
+FAIL every-solution-valid: all 10 solutions solve their cubes (Cube.isSolved + kit checker valid=true)
+PASS no-empty-solution: all 10 solution.txt files are non-empty
+FAIL solution-length: all lengths <= 22 (lens=[23,20,18,21,19,20,20,19,21,20])
+FAIL score-above-baseline: grade-local score 585383 (expected 666633), baseline 564967, gate cleared
+PASS retry-never-triggers: worst first-solution 1196750 nodes (i007-C), cap 4000000
+PASS main-stdlib-only: solver imports only node:fs/node:path + local .mjs; no fetch, no Date.now, no Math.random
+PASS repo-size: repo 49040 bytes (<= 1 MiB)
+
+3 FAILED: every-solution-valid, solution-length, score-above-baseline
